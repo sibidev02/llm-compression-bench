@@ -109,17 +109,5 @@ llm-compression-bench/
 
 ---
 
-## 📖 References
 
-- Hu et al. (2021) — [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685)
-- Dettmers et al. (2022) — [LLM.int8(): 8-bit Matrix Multiplication](https://arxiv.org/abs/2208.07339)
-- Abadi et al. (2016) — [Deep Learning with Differential Privacy](https://arxiv.org/abs/1607.00133)
-- Frantar & Alistarh (2023) — [SparseGPT: Unstructured Pruning](https://arxiv.org/abs/2301.00774)
 
----
-
-## 👤 Author
-
-Built by [Your Name] — CS/Data Science student, interested in efficient and trustworthy AI systems.
-
-Inspired by open research problems at DLR Institute for Data Science, Jena.
